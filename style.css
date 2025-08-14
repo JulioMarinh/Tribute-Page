@@ -1,0 +1,50 @@
+* { /* padrão colocar margin e padding 0 pra poder aproveitar o maximo do site */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f5f5;
+  height: 100vh;  /* o corpo tem essa altura */
+}
+
+header {
+  font-size: 40px; /* tamanho da fonte */
+  font-weight: bold; /* fonte em negrito */
+  background-color: #fff;
+  padding: 0.4em; /* o espaçamento entre a parte de baixo e cima */
+  text-align: center; /* colocar o texto no centro */
+}
+
+section {
+  margin: 0% 3%; /* o espaçamento entre a parte da esquerda e direita */
+  height: 83vh; /* altura de visualização */
+  display: grid; /* colunas em modelo de grande */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr) ); /* faz repetir ajute automatico de 300px o tornando mais resposivo */
+  text-align: center;
+}
+
+h4 {
+  font-size: 20px;
+}
+
+.footer { /* faz a mesma coisa que o header */
+  font-size: 40px; 
+  font-weight: bold;
+  background-color: #fff;
+  padding: 0.4em;
+  text-align: center;
+}
+
+a {
+  font-size: 20px;
+}
+
+.para {
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif; /* fonte do texto */
+  line-height: 30px;  /* altura da linha */
+  text-align: justify; /* faz o texto ser justificado ou pra um lado ou outro */
+  text-indent: 50px;  /* coloca um espaçamento na primeira linha do texto */
+}
+
